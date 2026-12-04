@@ -1,0 +1,20 @@
+{
+  "name": "pydantic_ai_skills",
+  "package": "pydantic-ai-skills",
+  "version": "1.0.0",
+  "title": "مكتبة pydantic_ai_skills — مكتبة pydantic_ai_skills للغة APL للغة APL",
+  "description": "مكتبة pydantic_ai_skills للغة APL. كلمات عربية للغة APL تلف حزمة pydantic_ai_skills.",
+  "entry": "pydantic_ai_skills_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pydantic-ai-skills"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pydantic_ai_skills"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pydantic_ai_skills"
+}
